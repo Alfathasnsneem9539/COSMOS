@@ -1,0 +1,542 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #020308;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #020308;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cosmos-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #020308;
+}
+
+/* HOMEPAGE */
+
+.cosmos-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 650px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 72% 48%,
+      #101b30 0%,
+      #070d19 32%,
+      #020308 72%
+    );
+}
+
+/* NAVIGATION */
+
+.navigation {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  width: 100%;
+  padding: 30px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: 5px;
+}
+
+.logo span,
+.cosmos-footer p span {
+  color: #d9b46b;
+}
+
+.nav-links {
+  display: flex;
+  gap: 38px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #c2c6d0;
+  font-size: 10px;
+  letter-spacing: 2px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: 9%;
+  width: 390px;
+  transform: translateY(-45%);
+}
+
+.eyebrow {
+  margin-bottom: 22px;
+  color: #d9b46b;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.hero-content h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(52px, 6vw, 82px);
+  line-height: 1.05;
+  font-weight: 400;
+  letter-spacing: -4px;
+}
+
+.hero-content h1 span {
+  color: #d9b46b;
+}
+
+.hero-description {
+  max-width: 350px;
+  margin-top: 25px;
+  color: #a6adbb;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.explore-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 35px;
+  padding: 15px 22px;
+  border: 1px solid rgba(217, 180, 107, 0.65);
+  color: #ffffff;
+  font-size: 10px;
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+}
+
+.explore-button:hover {
+  background: #d9b46b;
+  color: #080a10;
+}
+
+.explore-button span {
+  font-size: 16px;
+}
+
+/* EARTH SCENE */
+
+.scene {
+  position: absolute !important;
+  top: 0;
+  right: 0;
+  width: 70% !important;
+  height: 100% !important;
+  z-index: 1;
+}
+
+.planet-info {
+  position: absolute;
+  z-index: 4;
+  right: 8%;
+  bottom: 14%;
+  text-align: right;
+  pointer-events: none;
+}
+
+.planet-info h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.planet-info p {
+  margin-top: 7px;
+  color: #a6adbb;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.explore-label {
+  position: absolute;
+  z-index: 4;
+  right: 8%;
+  top: 18%;
+  color: #a6adbb;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.explore-label span {
+  color: #d9b46b;
+}
+
+.scroll-indicator {
+  position: absolute;
+  z-index: 5;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #a6adbb;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.scroll-indicator span {
+  margin-left: 10px;
+  color: #d9b46b;
+  font-size: 16px;
+}
+
+/* IMMERSIVE SOLAR SYSTEM */
+
+.solar-system-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 600px;
+  overflow: hidden;
+  background: #020308;
+}
+
+.solar-scene {
+  position: absolute !important;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* FOOTER */
+
+.cosmos-footer {
+  min-height: 130px;
+  padding: 35px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #020308;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.cosmos-footer p {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 20px;
+  letter-spacing: 4px;
+}
+
+.cosmos-footer > span {
+  color: #777f8e;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .navigation {
+    padding: 24px 6%;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .hero-content {
+    top: 30%;
+    left: 7%;
+    width: 85%;
+    transform: none;
+  }
+
+  .hero-content h1 {
+    font-size: 58px;
+  }
+
+  .hero-description {
+    max-width: 300px;
+    font-size: 12px;
+  }
+
+  .scene {
+    top: 28% !important;
+    width: 100% !important;
+    height: 72% !important;
+  }
+
+  .planet-info {
+    right: 7%;
+    bottom: 10%;
+  }
+
+  .explore-label {
+    top: auto;
+    right: 7%;
+    bottom: 27%;
+  }
+
+  .scroll-indicator {
+    bottom: 18px;
+    font-size: 8px;
+  }
+
+  .solar-system-section {
+    min-height: 550px;
+  }
+
+  .cosmos-footer {
+    padding: 30px 6%;
+    gap: 20px;
+  }
+
+  .cosmos-footer > span {
+    font-size: 7px;
+    text-align: right;
+  }
+}
+
+@media (max-width: 420px) {
+  .nav-links {
+    gap: 10px;
+  }
+
+  .nav-links a {
+    font-size: 7px;
+  }
+
+  .hero-content h1 {
+    font-size: 49px;
+  }
+}
+
+/* SOLAR SYSTEM HEADING */
+
+.solar-heading {
+  position: absolute;
+  z-index: 5;
+  top: 35px;
+  left: 7%;
+  pointer-events: none;
+}
+
+.solar-heading p {
+  color: #d9b46b;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.solar-heading span {
+  display: block;
+  margin-top: 9px;
+  color: #858d9b;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* PLANET INFORMATION PANEL */
+
+.planet-panel {
+  position: absolute;
+  z-index: 10;
+  top: 50%;
+  right: 5%;
+  transform: translateY(-50%);
+  width: 310px;
+  padding: 30px;
+  background: rgba(7, 12, 24, 0.94);
+  border: 1px solid rgba(217, 180, 107, 0.35);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 15px 60px rgba(0, 0, 0, 0.4);
+  animation: panelAppear 0.35s ease;
+}
+
+@keyframes panelAppear {
+  from {
+    opacity: 0;
+    transform: translate(20px, -50%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(0, -50%);
+  }
+}
+
+.planet-panel-close {
+  position: absolute;
+  top: 13px;
+  right: 16px;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 27px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.planet-panel-close:hover {
+  color: #d9b46b;
+}
+
+.panel-eyebrow {
+  color: #d9b46b;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.planet-panel h2 {
+  margin-top: 18px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 37px;
+  font-weight: 400;
+  letter-spacing: -1px;
+}
+
+.panel-type {
+  margin-top: 6px;
+  color: #d9b46b;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.panel-description {
+  margin-top: 22px;
+  color: #a6adbb;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.planet-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 25px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.planet-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.planet-stats span,
+.planet-fact span {
+  color: #858d9b;
+  font-size: 8px;
+  letter-spacing: 1.2px;
+}
+
+.planet-stats strong {
+  color: #ffffff;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.planet-fact {
+  margin-top: 23px;
+}
+
+.planet-fact span {
+  color: #d9b46b;
+}
+
+.planet-fact p {
+  margin-top: 10px;
+  color: #a6adbb;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* MOBILE PANEL */
+
+@media (max-width: 768px) {
+  .solar-heading {
+    top: 22px;
+    left: 6%;
+  }
+
+  .solar-heading p {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .planet-panel {
+    top: auto;
+    right: 5%;
+    bottom: 20px;
+    left: 5%;
+    transform: none;
+    width: 90%;
+    padding: 22px;
+  }
+
+  @keyframes panelAppear {
+    from {
+      opacity: 0;
+      transform: translateY(15px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .planet-panel h2 {
+    font-size: 29px;
+    margin-top: 12px;
+  }
+
+  .panel-description {
+    margin-top: 13px;
+  }
+
+  .planet-stats {
+    margin-top: 15px;
+    padding: 13px 0;
+  }
+
+  .planet-fact {
+    margin-top: 13px;
+  }
+}
